@@ -30,6 +30,8 @@ server_port = 80
 SOURCE_PORT = 45000   # cámbialo a un entero si quieres fijar el puerto de origen
 
 
+# - utiliza en WireShark el filtro: ip.addr == "source server" && tcp.port == #destination port" para poder ver toda la comunicación. 
+
 def construir_tabla_interfaces():
     """
     En Windows:
