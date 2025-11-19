@@ -1,0 +1,40 @@
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdm.toml
+*.pdm.lock
+
+# Configuración/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Capturas de Wireshark
+*.pcap
+*.pcapng
+capturas/
+Capturas/
+
+# Archivos de log
+*.log
+
+# Entornos y secretos
+.env
+.env.*
+*.secret
+*.bak
+*.tmp
+
+# Otros
+*.swp
+*.swo
